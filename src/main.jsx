@@ -10,7 +10,7 @@ createRoot(document.getElementById('root')).render(
     <ErrorBoundary FallbackComponent={ErrorFallback} 
                 onError={(error, info) => {console.error('Caught:', error, info.componentStack); toast.error(error.message) }}
                 onReset={() => {console.log('Resetting...'); window.location.reload()}}>
-      <App />
+      <Ap />
     </ErrorBoundary>
   </StrictMode>,
 )
